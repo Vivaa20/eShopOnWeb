@@ -9,7 +9,7 @@ env:
   LOCATION: westus2
   TEMPLATE-FILE: infra/webapp.bicep
   SUBSCRIPTION-ID: e61fec95-f212-4a6c-9fbb-3bcf48adbac8
-  WEBAPP-NAME: eshoponweb-webapp-vishwa1
+  WEBAPP-NAME: eshoponweb-webappvishwa1
 
 jobs:
   #Build, test and publish .net web project in repository
